@@ -1,0 +1,22 @@
+{
+  "name": "cantilever-160x80-fixed-rmin",
+  "domain": {"Lx": 2.0, "Ly": 1.0, "thickness": 1.0},
+  "mesh": {"nx": 160, "ny": 80},
+  "material": {"E": 1.0, "nu": 0.3, "penalty": 3.0, "Emin_ratio": 1e-9},
+  "supports": [{"edge": "left", "dofs": ["ux", "uy"]}],
+  "loads": [{"at": [2.0, 0.5], "force": [0.0, -1.0]}],
+  "volume_fraction": 0.5,
+  "filter": {"type": "density", "radius": 0.03333333333333333},
+  "optimizer": {
+    "max_iter": 160,
+    "move": 0.2,
+    "tol": 0.002,
+    "patience": 8,
+    "plateau_window": 20,
+    "plateau_rtol": 0.0005,
+    "x_min": 0.001,
+    "x_max": 1.0
+  },
+  "stl_threshold": 0.5,
+  "keep_largest_component": true
+}

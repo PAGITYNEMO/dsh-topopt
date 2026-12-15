@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Inverse design · topology optimization",
+    "description": "2D SIMP topology optimization: given a rectangular design domain, supports, point loads and a volume fraction, find a minimum-compliance material layout; returns a density preview PNG, NPZ, thresholded STL, manifest and verification metrics. v0.1 is 2D plane stress, single load case, experimental, not a manufacturing certificate."
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+*.py[cod]
+bench/out/
+topopt-out/
+.DS_Store
+Thumbs.db

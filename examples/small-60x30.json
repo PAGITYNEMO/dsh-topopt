@@ -1,0 +1,12 @@
+{
+  "name": "small-60x30",
+  "domain": {"Lx": 2.0, "Ly": 1.0, "thickness": 1.0},
+  "mesh": {"nx": 60, "ny": 30},
+  "material": {"E": 1.0, "nu": 0.3, "penalty": 3.0, "Emin_ratio": 1e-9},
+  "supports": [{"edge": "left", "dofs": ["ux", "uy"]}],
+  "loads": [{"at": [2.0, 0.5], "force": [0.0, -1.0]}],
+  "volume_fraction": 0.5,
+  "optimizer": {"max_iter": 160},
+  "stl_threshold": 0.5,
+  "keep_largest_component": true
+}

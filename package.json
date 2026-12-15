@@ -1,0 +1,55 @@
+{
+  "name": "@local/dsh-topopt",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "2-D SIMP topology optimization: compliance-minimising material layout from domain, supports, loads and a volume fraction; density preview, NPZ, threshold STL, manifest and verification metrics.",
+  "license": "MIT",
+  "author": "PAGITYNEMO",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PAGITYNEMO/dsh-topopt.git"
+  },
+  "homepage": "https://github.com/PAGITYNEMO/dsh-topopt#readme",
+  "bugs": {
+    "url": "https://github.com/PAGITYNEMO/dsh-topopt/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "worker.py",
+    "topopt_spec.py",
+    "topopt_core.py",
+    "topopt_artifacts.py",
+    "topopt_quality.py",
+    "topopt_run.py",
+    "topopt_verify.py",
+    "stl_utils.py",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "requirements.txt",
+    "examples/*.json",
+    "bench/*.mjs",
+    "test/*.mjs"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/topopt.test.mjs",
+    "bench": "node bench/bench.mjs"
+  }
+}
